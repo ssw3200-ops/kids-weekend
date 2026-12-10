@@ -1,0 +1,1894 @@
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+<!DOCTYPE html>
+<html lang="ko"> 
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="naver-site-verification" content="96779a1986c4155569afd1695536f2cb7d1dd902" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="description" content="대전광역시, 예약서비스, ok예약서비스, 시설이용, 강좌등록, 간편예약">
+<title>OK예약서비스 - 대전광역시</title>
+
+<!-- js -->
+<script type="text/javascript" src='/okr2019/js/okr2019/jquery-1.11.3.min.js'></script>
+<script type="text/javascript" src='/okr2019/js/okr2019/jquery.easing.1.3.min.js'></script>
+<script type="text/javascript" src='/okr2019/js/okr2019/common.js'></script>
+<script type="text/javascript" src='/okr2019/js/okr2019/swiper.min.js'></script>
+
+<script type="text/javascript" src="/okr2019/js/cmm/jquery/ui/jquery.ui.core.js"></script>
+<script type="text/javascript" src="/okr2019/js/cmm/jquery/ui/jquery.ui.widget.js"></script>
+<script type="text/javascript" src="/okr2019/js/cmm/jquery/ui/jquery.ui.datepicker.js"></script>
+<script type="text/javascript" src="/okr2019/js/cmm/jquery/ui/i18n/jquery.ui.datepicker-ko.js"></script>
+<script type="text/javascript" src="/okr2019/js/okr2019/jquery.bxslider.js"></script>
+<script type="text/javascript" src="/okr2019/js/okr2019/jquery.bxslider.min.js"></script>
+
+<!--
+<script type="text/javascript" src="/okr2019/js/cmm/jquery-1.10.2.min.js"></script>-->
+<script type="text/javascript" src='/okr2019/js/cmm/stringUtil.js'></script>
+<script type="text/javascript" src='/okr2019/js/cmm/commonUtil.js'></script>
+<script type="text/javascript" src="/okr2019/js/cmm/system_util.js" ></script>
+<script type="text/javascript" src="/okr2019/js/cmm/system_board.js" ></script>
+<script type="text/javascript" src="/okr2019/js/cmm/jquery.form.min.js"></script>
+<script type="text/javascript" src="/okr2019/js/cmm/menuUtil.js" ></script>
+<script type="text/javascript" src="/okr2019/js/cmm/menu_model.js" ></script>
+
+<link rel="stylesheet" type="text/css" href="/okr2019/css/okr2019/style.css">
+<link rel="stylesheet" type="text/css" href="/okr2019/css/okr2019/reduce.css">
+<link rel="stylesheet" type="text/css" href="/okr2019/css/okr2019/new_board.css">
+<link rel="stylesheet" type="text/css" href="/okr2019/css/cmm/custom-theme/jquery-ui.css" />
+<link rel="stylesheet" type="text/css" href="/okr2019/css/cmm/custom-theme/jquery.ui.theme.css" />
+<link rel="stylesheet" type="text/css" href="/okr2019/css/cmm/custom-theme/jquery.ui.datepicker.css" />
+
+<script type="text/javascript">
+
+// Onload Event Handler
+$(function(){
+	// Message Common
+	
+	
+});
+
+var delta = 300;
+var timerResize = null;
+
+var cacheWidth = $(window).width();
+$(window).resize(function(){
+var newWidth = $(window).width();
+if(newWidth !== cacheWidth){
+//do
+	clearTimeout(timerResize);
+	timerResize = setTimeout(resizeDone, delta);
+	function resizeDone(){
+		//location.reload();
+	}
+}
+});
+</script>
+
+<style>
+.ui-datepicker select.ui-datepicker-month {
+	width: 40%;
+	font-size: 11px;
+}
+
+.ui-datepicker select.ui-datepicker-year {
+	width: 40%;
+	font-size: 11px;
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" type="text/css" href="/okr2019/css/dtree.css"/>
+<link rel="stylesheet" type="text/css" href="/okr2019/css/board_site.css"/>
+<link rel="stylesheet" type="text/css" href="/okr2019/css/okr2019/style.css"/>
+<link rel="stylesheet" type="text/css" href="/okr2019/css/okr2019/content.css"/>
+
+<script type="text/javascript" src='/okr2019/js/netfunnel/netfunnel.js' charset="UTF-8"></script>
+<script type="text/javascript" src='/okr2019/js/netfunnel/skin_djdefault.js' charset="UTF-8"></script>
+
+<script type="text/javascript">
+
+//Onload Event Handler
+$(function(){
+	// Message Common
+	
+	
+});
+
+var today = new Date();
+var isYear = today.getFullYear().toString();
+var isMonth = (today.getMonth() + 1).toString();
+if(isMonth.length < 2){
+	isMonth = '0'+isMonth.toString();
+}
+var isDay = today.getDate().toString();
+if(isDay.length < 2){
+	isDay = '0'+isDay.toString();
+}
+var isHour = today.getHours().toString();
+var isMin = today.getMinutes().toString();
+var isDate = isYear + isMonth + isDay + isHour + isMin;
+
+var delta = 300;
+var timerResize = null;
+
+
+var cacheWidth = $(window).width();
+$(window).resize(function(){
+var newWidth = $(window).width();
+if(newWidth !== cacheWidth){
+//do
+	clearTimeout(timerResize);
+	timerResize = setTimeout(resizeDone, delta);
+	function resizeDone(){
+		location.reload();
+	}
+}
+});
+
+// jquery 달력 
+$(function(){
+	$('#startDt').datepicker({
+		//showOn:"both",
+		//buttonImage:"/okr2019/images/okr2019/images/icon_cal.png",
+		//buttonImageOnly:true,
+		//buttonText:"날짜선택",
+		changeMonth: true,
+		changeYear: true,
+		dateFormat: 'yy-mm-dd',
+		nextText:'',
+		prevText:'',
+	});
+	$('#endDt').datepicker({
+		//showOn:"both",
+		//buttonImage:"/okr2019/images/okr2019/images/icon_cal.png",
+		//buttonImageOnly:true,
+		//buttonText:"날짜선택",
+		changeMonth: true,
+		changeYear: true,
+		dateFormat: 'yy-mm-dd',
+		nextText:'',
+		prevText:'',
+		onClose:function(selectedDate){
+			// 2019.10.10 사용자가 3개월 이상 일수를 선택하였을 경우
+			// 비교하여 메세지 처리를 하기 위해 추가 한다. 차후 조건이 많아지면 해당 부분에 조건에 맞게 처리하는 방법으로 구성
+ 			// dateDiffDt(new Date(), selectedDate);  
+		}
+   });
+	$('#useStartDt').datepicker({
+		//showOn:"both",
+		//buttonImage:"/okr2019/images/okr2019/images/icon_cal.png",
+		//buttonImageOnly:true,
+		//buttonText:"날짜선택",
+		changeMonth: true,
+		changeYear: true,
+		dateFormat: 'yy-mm-dd',
+		nextText:'',
+		prevText:'',
+	});
+	$('#useEndDt').datepicker({
+		//showOn:"both",
+		//buttonImage:"/okr2019/images/okr2019/images/icon_cal.png",
+		//buttonImageOnly:true,
+		//buttonText:"날짜선택",
+		changeMonth: true,
+		changeYear: true,
+		dateFormat: 'yy-mm-dd',
+		nextText:'',
+		prevText:'',
+		onClose:function(selectedDate){
+		}
+   });
+});
+
+// 2019.10.10 예약 종료일에 입력 날자와 현재일자의 일수를 구한다.
+function dateDiffDt(today, selectedDate){
+    
+	var diffDate_1   = today instanceof Date ? today : new Date(today);
+	var diffDate_2   = selectedDate instanceof Date ? selectedDate : new Date(selectedDate);
+	
+	
+	diffDate_1 = new Date(diffDate_1.getFullYear(), diffDate_1.getMonth()+1, diffDate_1.getDate());
+	diffDate_2 = new Date(diffDate_2.getFullYear(), diffDate_2.getMonth()+1, diffDate_2.getDate());
+	var diff = Math.abs(diffDate_2.getTime() - diffDate_1.getTime());
+	diff = Math.ceil(diff / (1000 * 3600 * 24));
+	
+	// 2019.10.10 9일 보다 크면 메세지 처리
+	if(diff > '91')
+	{
+	  alert("예약 종료일 최대일자를 초과하였습니다.");
+	  $("#rgstEnd").val();
+	  return false();
+	}
+}
+
+
+
+// 2019.10.10 detail 이동시 사용 주소
+function moveToFcltInfoMngDetail(itecd, fcltSeq, rsvtSeq, rsvtDtlSeq, RSVT_MTHD_TPCD,statCd,dgr ,tabNo) 
+{
+	$("#dtlItecd").val(itecd);            	// 기관구분코드 
+	$("#dtlFcltSeq").val(fcltSeq);          // 시설순번
+	$("#dtlRsvtSeq").val(rsvtSeq);          // 예약순번
+	$("#dtlRsvtDtlSeq").val(rsvtDtlSeq);   	// 예약상세순번    
+	$("#dtlTabNo").val(tabNo);   			// 시설소개, 예약하기 탭 구분
+	$("#statCd").val(statCd);   			// 접수상태 코드 추가 
+	$("#dgr").val(dgr);   			// 기수 추가 
+	
+	$('#frmDtl').attr("action","/okr2019/eduRsvtDtl.do");
+	
+// 	NetFunnel_Action({action_id:"okr2019",skin_id:"okr2019"},function(ev,ret){
+		$('#frmDtl').submit();
+// 	});
+}
+
+/**
+ * 2019.10.10 페이지 검색 및 주소 변경
+ */
+function fcltSearch(idx) 
+{
+	var currPage = 1;
+	if (idx != '' && idx != undefined) {
+		currPage = idx;
+	}
+	
+	
+	// 2019.10.15 시작일이 입력값이 있을 경우만 체크
+	$('#pageIdx').val(parseInt(currPage));
+	
+	$('#pubFcltInfoListForm').attr("action","/okr2019/eduRsvtList.do");
+	$('#pubFcltInfoListForm').submit();
+	
+}
+
+function pageViewTypeReLoad(listType) {
+	$('#eduRsvtListType').val(listType);
+	$('#pubFcltInfoListForm').attr("action","/okr2019/eduRsvtList.do");
+	$('#pubFcltInfoListForm').submit();
+};
+</script>
+<body>
+<form id="frmDtl"  action="/okr2019/eduRsvtDtl.do" method="POST" target="_self">
+    <input type="hidden" id="dtlItecd"            name="itecd"           value="" />
+    <input type="hidden" id="dtlFcltSeq"          name="fcltSeq"         value="" />
+    <input type="hidden" id="dtlRsvtSeq"          name="rsvtSeq"         value="" />
+    <input type="hidden" id="dtlRsvtDtlSeq"       name="rsvtUseDtlSeq"   value="" />
+    <input type="hidden" id="dtlFcltClsfcCd"      name="fcltClsfcCd"     value="" />
+    <input type="hidden" id="dtlRsvtClsfcTpcd"    name="rsvtClsfcTpcd"   value="" />
+    <input type="hidden" id="dtlTabNo"            name="tabNo" 	  	     value="" />
+    <input type="hidden" id="dtlMenuSeq"          name="menuSeq" 	  	 value="8100" />
+    <input type="hidden" id="statCd"          name="statCd" 	  	 value="" />
+    <input type="hidden" id="dgr"          name="dgr" 	  	 value="" />
+</form>
+
+<div class="skiptoContent"> <a href="#content">본문내용 바로가기</a> <a href="#gnb">메인메뉴 바로가기</a> </div>
+<div id="content">
+	<div class="wrap"> 
+ 		<!-- header -->
+ 		
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+
+<!--
+	// IE, 크롬 F5방지
+	$(document).keydown(function(e){
+		
+		var key = (e) ? e.keyCode : event.keyCode;
+		if(key == 116 || (event.ctrlKey == true && key == 82)){
+			event.keyCode = 0;
+			event.cancelBubble = true;
+			event.returnValue = false;
+			return false;
+		}
+	});
+	
+	
+	
+function getRsvtSearch(){
+	
+	var searchWord = $("#searchKeyword").val();
+	var category = $("#menu").val();
+	if(searchWord == ""){
+		alert("검색어를 입력하십시오.");
+		$("#searchKeyword").focus();
+		return false;
+	}
+	
+	 var rsvtTpcd =  $("#rsvtTpcd").val()  ;
+	 
+	 if(rsvtTpcd == "00"){ //전체
+		 $("#searchEngine").attr("action","/okr2019/allRsvtList.do");
+	 }else if(rsvtTpcd == "01"){ //강좌
+		 $("#menuSeq").val("8101") ;
+		 $("#searchEngine").attr("action","/okr2019/eduRsvtList.do");
+	 }else if(rsvtTpcd == "02"){ //체험
+		$("#menuSeq").val("8201") ;
+		$("#searchEngine").attr("action","/okr2019/expRsvtList.do");
+	 } else if(rsvtTpcd == "03"){ //관람
+			$("#menuSeq").val("8203") ;
+			$("#searchEngine").attr("action","/okr2019/expRsvtList.do");
+	 }else if(rsvtTpcd == "04"){ //체육시설
+			$("#menuSeq").val("8701") ;
+			$("#searchEngine").attr("action","/okr2019/lendRsvtList.do");
+	 }else if(rsvtTpcd == "05"){ //공연장시설
+			$("#menuSeq").val("8702") ;
+			$("#searchEngine").attr("action","/okr2019/lendRsvtList.do");
+	 } 
+	
+	
+	$('#searchEngine').submit();
+	
+}
+
+	/** 지도보기 */
+	function daumMapCall(itecd,address,itenm){
+		$('#MapAddress201402').val(address);
+		$('#IteName201402').val(itenm);
+		
+		url = "/okr2019/OkrDaumMap.do?itecd="+itecd;
+		var winRoadAddr = window.open(url, "winRoadAddr", "resizable=no, status=no, scrollbars=yes, toolbar=no, menubar=no, width=650, height=710");
+		winRoadAddr.focus();	
+	}
+
+	/** 마이페이지 팝업 **/
+	function openMyPagePopup() {
+		window.open('/okr2019/memberWrite.do','popup','width=1000, height=800,resizable=yes, scrollbars=yes, top=50, left=100');
+	}	
+	
+	
+	
+//-->
+</script>
+
+<!-- header -->
+<header class="header">
+	<h1 class="logo top-logo">
+		<a href="/okr2019/index.do">OK예약서비스</a>
+	</h1>
+	<div class="topSrch">
+		<a href="">검색하기</a>
+		<div class="layerSrch top-srch">
+			<!-- 검색어 입력 레이어 -->
+			<div class="srch-box">
+				<form name="searchEngine" id="searchEngine" method="POST">
+					<input type="hidden" id="menuSeq"          name="menuSeq" 	  	 value="" />
+					<input type="hidden" id="searchType"          name="searchType" 	  	 value="02" />
+				  <div class="srch_sel">
+						<select id="rsvtTpcd" name="rsvtTpcd" title="검색대상을 선택합니다">
+							<option value="00" >전체</option>
+							<option value="01" >강좌</option>
+							<option value="02" >체험</option>
+							<option value="03" >관람</option>
+							<option value="04" >체육시설</option>
+							<option value="05" >공연장시설</option>
+						</select>
+				  </div>
+					
+					<input type="text" title="검색어 입력" name="keyword" id="searchKeyword" value="" />
+					<button onclick="javascript:getRsvtSearch(); return false;">Search</button>
+				</form>
+			</div>
+		</div>
+	</div>
+	
+	<div class="layerGnb top-gnb">
+		<div class="bgLayer">
+			<a href="/okr2019/OkrMbleList.do?menuSeq=8801" title="즉시감면요금 대상 확인 페이지로 이동합니다" class="gnb_left_link">
+				방문없이! 어디서든 자격확인! 즉시감면요금 대상을 확인하고 더 저렴하게 이용하세요!
+			</a>
+		</div>
+		
+		<div class="wrapCnt">
+			<h1 class="logo hidePc">
+				<a href="/okr2019/index.do">
+					<img src="/okr2019/images/okr2019/common/logo_mbl.png" alt="ok예약서비스. daejeon metropolitan city">
+				</a>
+			</h1>
+			<div class="util">
+				<ul>
+					<li>
+						<a href="/okr2019/index.do">
+							HOME
+						</a>
+					</li>
+
+					
+						
+						
+						
+							<li class="login">
+								<a id="btnLogin" href="https://www.daejeon.go.kr/integ/integMemberLogin.do?siteCd=OKR&rtUrl=/okr2019/index.do">로그인</a>
+							</li>
+						
+					
+
+						<li class="sitemap2"><a href="/okr2019/sitemap.do">사이트맵</a></li>
+						<li><a href="/index.do" target="_blank" title="새창으로 이동"><strong>대전광역시청</strong></a></li>
+					</ul>
+					<div class="util_etc btnSrch">
+						<a href="javascript:;" class="btn_search">검색하기</a>
+					</div>
+				</div>
+				
+				<nav class="gnb sub-gnb" id="gnb">
+				<ul>
+					
+					
+						
+					
+						
+							<li  >
+								
+									
+										
+										
+											
+										
+									
+									<a href="/okr2019/OkrEduList.do?menuSeq=8100" >강좌/교육</a>
+									
+										<ul class="depth2 first">
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrEduList.do?menuSeq=8101" >강좌</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrEduList.do?menuSeq=8102" >교육</a></li>
+											
+										</ul>
+									
+								
+							</li>
+							
+						
+					
+						
+					
+						
+					
+						
+							<li  >
+								
+									
+										
+										
+											
+										
+									
+									<a href="/okr2019/OkrExpList.do?menuSeq=8200" >체험/관람</a>
+									
+										<ul class="depth2 ">
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrExpList.do?menuSeq=8201" >체험</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrExpList.do?menuSeq=8203" >관람</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrEduList.do?menuSeq=8105" >농장분양</a></li>
+											
+										</ul>
+									
+								
+							</li>
+							
+						
+					
+						
+					
+						
+					
+						
+					
+						
+							<li  >
+								
+									
+										
+										
+											
+										
+									
+									<a href="/okr2019/OkrFcltHireList.do?menuSeq=8700" >시설대관</a>
+									
+										<ul class="depth2 ">
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrFcltHireList.do?menuSeq=8701" >체육시설</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrFcltHireList.do?menuSeq=8407" >교육시설</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrFcltHireList.do?menuSeq=8702" >공연시설</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/lendOtherFcltRsvtList.do?menuSeq=8901" >기타시설</a></li>
+											
+										</ul>
+									
+								
+							</li>
+							
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+							<li  >
+								
+									
+										
+										
+											
+										
+									
+									<a href="/okr2019/pblcFcltList.do?menuSeq=8900" >공연/전시</a>
+									
+										<ul class="depth2 ">
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/pblcFcltList.do?menuSeq=8202" >공연</a></li>
+											
+										</ul>
+									
+								
+							</li>
+							
+						
+					
+						
+					
+						
+							<li  >
+								
+									
+										
+										
+											
+										
+									
+									<a href="/okr2019/OkrNoticeList.do?menuSeq=8600" >이용안내</a>
+									
+										<ul class="depth2 ">
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrNoticeList.do?menuSeq=8601" >공지사항</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrMbleList.do?menuSeq=8801" >요금감면확인</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrFactoryInfo.do?menuSeq=8607" >예약가능 시설</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/okrUserRsvtList.do?menuSeq=8907" >예약정보 리스트</a></li>
+											
+										</ul>
+									
+								
+							</li>
+							
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+							<li  >
+								
+									
+										
+										
+											
+										
+									
+									<a href="/okr2019/OkrReservedInfo.do?menuSeq=8500" >나의예약현황</a>
+									
+										<ul class="depth2 ">
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrReservedInfo.do?menuSeq=8501" >예약/결제 정보</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/OkrCertificateList.do?menuSeq=8502" >모바일증명서</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/memberWrite.do?menuSeq=8503" >회원정보수정</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/okrUserFnshIssuList.do?menuSeq=8905" >수료증 발급</a></li>
+											
+												
+													
+													
+														
+													
+												
+												<li ><a href="/okr2019/okrUserDj119IssuList.do?menuSeq=8906" >소방본부 이수증 발급</a></li>
+											
+										</ul>
+									
+								
+							</li>
+							
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+				</ul>
+			</nav>
+		</div>
+	</div>
+	
+	<div class="gnb_etc btnSrch">
+		<a href="/okr2019/sitemap.do" class="sitemap"><i>사이트맵</i></a>
+	</div>
+
+	<div class="btnToggleMn hidePc mo-sitemap">
+		<a class="btnClose" href="javascript:;"><i>전체메뉴 열기</i></a>
+	</div>
+</header>
+<!-- //header -->
+
+<form name="mapPopup" id="mapPopup" method="post" style="display: none;">
+	<label><input type="hidden" id="MapAddress201402" name="MapAddress201402"></label>
+	<label><input type="hidden" id="IteName201402" name="IteName201402"></label>
+</form>
+
+ 		<!-- //header --> 
+ 
+ 		<!-- contents -->
+ 		<div class="container">
+   			<!-- container -->
+   			<div id="container_wrap">
+     			<div class="wrapCnt">
+       				
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+	
+</script>
+
+
+
+
+<header>
+	<h2 class="tit">
+		
+			
+		
+			
+		
+			
+				강좌<span></span>
+				
+				
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+	</h2>
+	<div class="bcNav"> 
+		<span class="home"><a href="/okr2019/index.do">홈</a></span> 
+		
+			
+		
+			
+			<span>
+				
+					
+					
+							
+					
+				
+				<a href="/okr2019/OkrEduList.do?menuSeq=8100">강좌/교육</a>
+			</span>
+			
+		
+			
+			<span>
+				
+					
+					
+							
+					
+				
+				강좌
+			</span>
+			
+		
+	</div>
+	<ul class="listIcon">
+		
+		<li class="sns02" style="display: none;"><a href="#none" onclick="javascript:facebook()" title="대전광역시 페이스북 새 창으로 이동">Facebook</a></li>
+		<li class="sns01" style="display: none;"><a href="#none" onclick="javascript:twitter('OK예약서비스 강좌')" title="대전광역시 트위터 새 창으로 이동">Twitter</a></li>
+		<li class="print"><a href="#none" onclick="javascript:printPart('content'); return false;">인쇄</a></li>
+	</ul>
+</header>
+
+
+
+
+       				<!-- contents -->
+       				<div class="contents" id="content">
+       					<!-- 검색 -->
+       					<div class="basic_box5">
+		              		<form id="pubFcltInfoListForm" name="pubFcltInfoListForm" action="/okr2019/eduRsvtList.do" method="POST" target="_self">
+								<input type="hidden" id="pageIdx"       name="pageIdx" 	      value="1">
+								<input type="hidden" id="menuSeq"       name="menuSeq" 	      value="8100">
+								<input type="hidden" id="fcltClsfcCd"   name="fcltClsfcCd"    value="" />
+								<input type="hidden" id="eduRsvtListType" name="eduRsvtListType" value="text"/>
+								<div class="srchbox first">
+									<span>상세검색</span>
+									<ul>
+										<li>
+											<strong>서비스지역</strong>
+											<select id="searchTypeCityProvinceCd" name="cityProvinceTpcd">
+				                  				<option value="000" selected="selected">전체</option>
+				                  				
+					                  				<option value="001" >동구</option>
+				                  				
+					                  				<option value="002" >중구</option>
+				                  				
+					                  				<option value="003" >서구</option>
+				                  				
+					                  				<option value="004" >유성구</option>
+				                  				
+					                  				<option value="005" >대덕구</option>
+				                  				
+				                  			</select>
+										</li>
+										<li>
+											<strong>서비스상태</strong>
+											<select id="searchTypeRsvtUseStatCd" name="rsvtUseStatTpcd" style="width: 90px;">
+				                  			    <option selected="selected"    value="" >전체</option>
+				                  			    <option  value="001">접수대기</option>
+				                  			    <option  value="002">접수중</option>
+				                  			    <option  value="003">인원마감</option>
+				                  			    <option  value="004">접수종료</option>
+				                  			    <option  value="005">대기자 접수중</option>
+				                  			</select>
+										</li>
+										<li class="calendar">
+											<strong>접수기간</strong>
+											<input type="text" name="startDt" id="startDt" value="" placeholder="시작일">
+											~
+											<input type="text" name="endDt" id="endDt" value="" placeholder="종료일">
+										</li>
+										<li class="calendar">
+											<strong>이용기간</strong>
+											<input type="text" name="useStartDt" id="useStartDt" value="" placeholder="시작일">
+											~
+											<input type="text" name="useEndDt" id="useEndDt" value="" placeholder="종료일">
+										</li>
+									</ul>
+								</div>
+								<div class="srchbox last">
+									<span>검색어입력</span>
+									<ul>
+										<li>
+											<strong class="lett">운영기관</strong>
+											<select id="searchType" name="searchType" style="width: 170px;">
+				                  			    <option value="02" >예약명</option>
+				                  			    <option value="01" >시설명</option>
+				                  			</select>
+											<input id="searchKeyword" 
+															name="keyword"
+															type="text"
+															placeholder="검색어를 입력해 주세요"
+															value=""
+															style="width:400px;"
+															onkeyup="if(event.keyCode == 13) fcltSearch(1);"/>
+			                  				<input title="검색" type="button" class="search_btn2" onclick="javascript:fcltSearch(1);" value="검색" style="cursor: pointer;">
+										</li>
+									</ul>
+								</div>
+			                 </form>	
+		              	</div>
+		              	
+	       				<!-- board list -->  
+	       				<div class="boardList mtMd">
+							<div class="counterBox">
+								<p class="total_counter">총 <strong>6569</strong>건&nbsp;&nbsp;|&nbsp;&nbsp;<strong>1/657</strong> 페이지</p>
+								<div class="btn_view">
+									<a href="javascript: pageViewTypeReLoad('image');" class="imgtype ">이미지보기</a>
+									<a href="javascript: pageViewTypeReLoad('text');" class="listtype  active">리스트보기</a>
+								</div>
+							</div>
+							
+							
+				  				
+				  					<table class="ntable_styl">
+										
+										<caption>
+		                					게시물 목록이며 번호, 시설명, 예약명, 모집방법, 접수기간, 이용기간, 수강료, 접수자/정원, 접수상태 순으로 정보를 제공합니다.
+		                				</caption>
+										<colgroup>
+											<col width="5%">
+											<col width="12%">
+											<col width="auto">
+											<col width="7%">
+											<col width="17%">
+											<col width="17%">
+											<col width="7%">
+											<col width="7%">
+											<col width="8%">
+										</colgroup>
+										<thead>
+											<tr>
+												<th scope="col">번호</th>
+												<th scope="col">시설명</th>
+												<th scope="col">예약명</th>
+												<th scope="col">모집방법</th>
+												<th scope="col">접수기간</th>
+												<th scope="col">이용기간</th>
+												<th scope="col">수강료</th>
+												<th scope="col">접수자/정원</th>
+												<th scope="col">접수상태</th>							                
+											</tr>
+										</thead>
+										<tbody id="eduRsvtList">
+											
+												
+													
+													
+													
+													
+													<tr  >
+														<td data-cell-header="번호">
+															6569
+														</td>
+														<td data-cell-header="시설명">	
+															한밭도서관
+														</td>
+														<td data-cell-header="예약명">
+															<a style="font-weight: bold; text-decoration: underline;" href="javascript: moveToFcltInfoMngDetail('I100000',271,17540,38871,'001','003','1','tab2');">
+																반짝반짝 책공방
+															</a> 
+														</td>
+														<td data-cell-header="모집방법">
+															선착순
+														</td>
+														<td data-cell-header="접수기간">
+															
+																
+																
+																	2026-12-09
+																	
+																		~ 2026-12-18
+																	
+																	
+																
+															
+														</td>
+														<td data-cell-header="이용기간">
+															2026-12-19
+																		                    					
+															
+																<br>(토)
+															
+															<br>(10:00 ~ 11:30)
+														</td>
+														<td data-cell-header="수강료">
+															
+																
+																
+																
+																무료
+																
+															
+														</td>
+														<td data-cell-header="접수자/정원">
+															
+																
+																
+																
+																
+																
+																	25 / 15
+																
+															
+														</td>
+														<td data-cell-header="접수상태">
+															
+																
+																
+																
+																
+																<span class="btn_end4" >인원마감</span>
+																
+																
+																
+																
+															
+														</td>
+													</tr>
+												
+													
+													
+													
+													
+													<tr  >
+														<td data-cell-header="번호">
+															6568
+														</td>
+														<td data-cell-header="시설명">	
+															여성가족원(본원)
+														</td>
+														<td data-cell-header="예약명">
+															<a style="font-weight: bold; text-decoration: underline;" href="javascript: moveToFcltInfoMngDetail('I100000',221,17526,38838,'002','004','1','tab2');">
+																폼롤러바디케어(주말)
+															</a> 
+														</td>
+														<td data-cell-header="모집방법">
+															추첨식
+														</td>
+														<td data-cell-header="접수기간">
+															
+																
+																
+																	2026-12-03
+																	
+																		~ 2026-12-10
+																	
+																	
+																
+															
+														</td>
+														<td data-cell-header="이용기간">
+															2027-01-09
+															
+					                    						~ 2027-03-27
+																		                    					
+															
+																<br>(토)
+															
+															<br>(00:00 ~ 00:00)
+														</td>
+														<td data-cell-header="수강료">
+															
+																30,000
+																
+																
+																
+																
+															
+														</td>
+														<td data-cell-header="접수자/정원">
+															
+																
+																
+																
+																
+																
+																	24 / 20
+																
+															
+														</td>
+														<td data-cell-header="접수상태">
+															
+																
+																
+																
+																
+																
+																<span class="btn_end4" >접수종료</span>
+																
+																
+																
+															
+														</td>
+													</tr>
+												
+													
+													
+													
+													
+													<tr  >
+														<td data-cell-header="번호">
+															6567
+														</td>
+														<td data-cell-header="시설명">	
+															여성가족원(본원)
+														</td>
+														<td data-cell-header="예약명">
+															<a style="font-weight: bold; text-decoration: underline;" href="javascript: moveToFcltInfoMngDetail('I100000',221,17523,38834,'002','004','1','tab2');">
+																다이어트댄스(주말)
+															</a> 
+														</td>
+														<td data-cell-header="모집방법">
+															추첨식
+														</td>
+														<td data-cell-header="접수기간">
+															
+																
+																
+																	2026-12-03
+																	
+																		~ 2026-12-10
+																	
+																	
+																
+															
+														</td>
+														<td data-cell-header="이용기간">
+															2027-01-09
+															
+					                    						~ 2027-03-27
+																		                    					
+															
+																<br>(토)
+															
+															<br>(00:00 ~ 00:00)
+														</td>
+														<td data-cell-header="수강료">
+															
+																30,000
+																
+																
+																
+																
+															
+														</td>
+														<td data-cell-header="접수자/정원">
+															
+																
+																
+																
+																
+																
+																	54 / 30
+																
+															
+														</td>
+														<td data-cell-header="접수상태">
+															
+																
+																
+																
+																
+																
+																<span class="btn_end4" >접수종료</span>
+																
+																
+																
+															
+														</td>
+													</tr>
+												
+													
+													
+													
+													
+													<tr  >
+														<td data-cell-header="번호">
+															6566
+														</td>
+														<td data-cell-header="시설명">	
+															여성가족원(본원)
+														</td>
+														<td data-cell-header="예약명">
+															<a style="font-weight: bold; text-decoration: underline;" href="javascript: moveToFcltInfoMngDetail('I100000',221,17522,38835,'002','004','1','tab2');">
+																코어강화근력운동(주말)
+															</a> 
+														</td>
+														<td data-cell-header="모집방법">
+															추첨식
+														</td>
+														<td data-cell-header="접수기간">
+															
+																
+																
+																	2026-12-03
+																	
+																		~ 2026-12-10
+																	
+																	
+																
+															
+														</td>
+														<td data-cell-header="이용기간">
+															2027-01-09
+															
+					                    						~ 2027-03-27
+																		                    					
+															
+																<br>(토)
+															
+															<br>(00:00 ~ 00:00)
+														</td>
+														<td data-cell-header="수강료">
+															
+																30,000
+																
+																
+																
+																
+															
+														</td>
+														<td data-cell-header="접수자/정원">
+															
+																
+																
+																
+																
+																
+																	62 / 24
+																
+															
+														</td>
+														<td data-cell-header="접수상태">
+															
+																
+																
+																
+																
+																
+																<span class="btn_end4" >접수종료</span>
+																
+																
+																
+															
+														</td>
+													</tr>
+												
+													
+													
+													
+													
+													<tr  >
+														<td data-cell-header="번호">
+															6565
+														</td>
+														<td data-cell-header="시설명">	
+															여성가족원(본원)
+														</td>
+														<td data-cell-header="예약명">
+															<a style="font-weight: bold; text-decoration: underline;" href="javascript: moveToFcltInfoMngDetail('I100000',221,17518,38829,'002','004','1','tab2');">
+																통기타(주말)
+															</a> 
+														</td>
+														<td data-cell-header="모집방법">
+															추첨식
+														</td>
+														<td data-cell-header="접수기간">
+															
+																
+																
+																	2026-12-03
+																	
+																		~ 2026-12-10
+																	
+																	
+																
+															
+														</td>
+														<td data-cell-header="이용기간">
+															2027-01-09
+															
+					                    						~ 2027-03-27
+																		                    					
+															
+																<br>(토)
+															
+															<br>(00:00 ~ 00:00)
+														</td>
+														<td data-cell-header="수강료">
+															
+																30,000
+																
+																
+																
+																
+															
+														</td>
+														<td data-cell-header="접수자/정원">
+															
+																
+																
+																
+																
+																
+																	33 / 25
+																
+															
+														</td>
+														<td data-cell-header="접수상태">
+															
+																
+																
+																
+																
+																
+																<span class="btn_end4" >접수종료</span>
+																
+																
+																
+															
+														</td>
+													</tr>
+												
+													
+													
+													
+													
+													<tr  >
+														<td data-cell-header="번호">
+															6564
+														</td>
+														<td data-cell-header="시설명">	
+															여성가족원(본원)
+														</td>
+														<td data-cell-header="예약명">
+															<a style="font-weight: bold; text-decoration: underline;" href="javascript: moveToFcltInfoMngDetail('I100000',221,17486,38796,'002','004','1','tab2');">
+																라떼아트(주말)
+															</a> 
+														</td>
+														<td data-cell-header="모집방법">
+															추첨식
+														</td>
+														<td data-cell-header="접수기간">
+															
+																
+																
+																	2026-12-03
+																	
+																		~ 2026-12-10
+																	
+																	
+																
+															
+														</td>
+														<td data-cell-header="이용기간">
+															2027-01-09
+															
+					                    						~ 2027-03-27
+																		                    					
+															
+																<br>(토)
+															
+															<br>(00:00 ~ 00:00)
+														</td>
+														<td data-cell-header="수강료">
+															
+																30,000
+																
+																
+																
+																
+															
+														</td>
+														<td data-cell-header="접수자/정원">
+															
+																
+																
+																
+																
+																
+																	11 / 10
+																
+															
+														</td>
+														<td data-cell-header="접수상태">
+															
+																
+																
+																
+																
+																
+																<span class="btn_end4" >접수종료</span>
+																
+																
+																
+															
+														</td>
+													</tr>
+												
+													
+													
+													
+													
+													<tr  >
+														<td data-cell-header="번호">
+															6563
+														</td>
+														<td data-cell-header="시설명">	
+															여성가족원(본원)
+														</td>
+														<td data-cell-header="예약명">
+															<a style="font-weight: bold; text-decoration: underline;" href="javascript: moveToFcltInfoMngDetail('I100000',221,17484,38794,'002','004','1','tab2');">
+																웰빙샐러드&amp;샌드위치(주말)
+															</a> 
+														</td>
+														<td data-cell-header="모집방법">
+															추첨식
+														</td>
+														<td data-cell-header="접수기간">
+															
+																
+																
+																	2026-12-03
+																	
+																		~ 2026-12-10
+																	
+																	
+																
+															
+														</td>
+														<td data-cell-header="이용기간">
+															2027-01-09
+															
+					                    						~ 2027-03-27
+																		                    					
+															
+																<br>(토)
+															
+															<br>(00:00 ~ 00:00)
+														</td>
+														<td data-cell-header="수강료">
+															
+																30,000
+																
+																
+																
+																
+															
+														</td>
+														<td data-cell-header="접수자/정원">
+															
+																
+																
+																
+																
+																
+																	33 / 15
+																
+															
+														</td>
+														<td data-cell-header="접수상태">
+															
+																
+																
+																
+																
+																
+																<span class="btn_end4" >접수종료</span>
+																
+																
+																
+															
+														</td>
+													</tr>
+												
+													
+													
+													
+													
+													<tr  >
+														<td data-cell-header="번호">
+															6562
+														</td>
+														<td data-cell-header="시설명">	
+															여성가족원(본원)
+														</td>
+														<td data-cell-header="예약명">
+															<a style="font-weight: bold; text-decoration: underline;" href="javascript: moveToFcltInfoMngDetail('I100000',221,17464,38774,'002','004','1','tab2');">
+																IT를 활용한 부동산투자(주말)
+															</a> 
+														</td>
+														<td data-cell-header="모집방법">
+															추첨식
+														</td>
+														<td data-cell-header="접수기간">
+															
+																
+																
+																	2026-12-03
+																	
+																		~ 2026-12-10
+																	
+																	
+																
+															
+														</td>
+														<td data-cell-header="이용기간">
+															2027-01-09
+															
+					                    						~ 2027-03-27
+																		                    					
+															
+																<br>(토)
+															
+															<br>(00:00 ~ 00:00)
+														</td>
+														<td data-cell-header="수강료">
+															
+																30,000
+																
+																
+																
+																
+															
+														</td>
+														<td data-cell-header="접수자/정원">
+															
+																
+																
+																
+																
+																
+																	16 / 24
+																
+															
+														</td>
+														<td data-cell-header="접수상태">
+															
+																
+																
+																
+																
+																
+																<span class="btn_end4" >접수종료</span>
+																
+																
+																
+															
+														</td>
+													</tr>
+												
+													
+													
+													
+													
+													<tr  >
+														<td data-cell-header="번호">
+															6561
+														</td>
+														<td data-cell-header="시설명">	
+															여성가족원(본원)
+														</td>
+														<td data-cell-header="예약명">
+															<a style="font-weight: bold; text-decoration: underline;" href="javascript: moveToFcltInfoMngDetail('I100000',221,17463,38773,'002','004','1','tab2');">
+																스마트폰영상편집(주말)
+															</a> 
+														</td>
+														<td data-cell-header="모집방법">
+															추첨식
+														</td>
+														<td data-cell-header="접수기간">
+															
+																
+																
+																	2026-12-03
+																	
+																		~ 2026-12-10
+																	
+																	
+																
+															
+														</td>
+														<td data-cell-header="이용기간">
+															2027-01-09
+															
+					                    						~ 2027-03-27
+																		                    					
+															
+																<br>(토)
+															
+															<br>(00:00 ~ 00:00)
+														</td>
+														<td data-cell-header="수강료">
+															
+																30,000
+																
+																
+																
+																
+															
+														</td>
+														<td data-cell-header="접수자/정원">
+															
+																
+																
+																
+																
+																
+																	33 / 24
+																
+															
+														</td>
+														<td data-cell-header="접수상태">
+															
+																
+																
+																
+																
+																
+																<span class="btn_end4" >접수종료</span>
+																
+																
+																
+															
+														</td>
+													</tr>
+												
+													
+													
+													
+													
+													<tr  >
+														<td data-cell-header="번호">
+															6560
+														</td>
+														<td data-cell-header="시설명">	
+															여성가족원(본원)
+														</td>
+														<td data-cell-header="예약명">
+															<a style="font-weight: bold; text-decoration: underline;" href="javascript: moveToFcltInfoMngDetail('I100000',221,17462,38772,'002','004','1','tab2');">
+																문서작성실무(주말)
+															</a> 
+														</td>
+														<td data-cell-header="모집방법">
+															추첨식
+														</td>
+														<td data-cell-header="접수기간">
+															
+																
+																
+																	2026-12-03
+																	
+																		~ 2026-12-10
+																	
+																	
+																
+															
+														</td>
+														<td data-cell-header="이용기간">
+															2027-01-09
+															
+					                    						~ 2027-03-27
+																		                    					
+															
+																<br>(토)
+															
+															<br>(00:00 ~ 00:00)
+														</td>
+														<td data-cell-header="수강료">
+															
+																30,000
+																
+																
+																
+																
+															
+														</td>
+														<td data-cell-header="접수자/정원">
+															
+																
+																
+																
+																
+																
+																	31 / 23
+																
+															
+														</td>
+														<td data-cell-header="접수상태">
+															
+																
+																
+																
+																
+																
+																<span class="btn_end4" >접수종료</span>
+																
+																
+																
+															
+														</td>
+													</tr>
+												
+											
+											
+										</tbody>
+									</table>
+				  				
+				  				
+				  				
+				  			
+							
+				  			<div class="paging">
+	                			<div class="boardbtn">
+	                  				<div class="pagination">
+	                  					
+	                  						<a class="direction"  href="#this" onclick="fcltSearch(1); return false;"><img src="/images/common/page_01.gif" alt="처음 페이지으로"></a><a class="direction first" href="#this" onclick="fcltSearch(1); return false;"><img src="/images/common/page_02.gif" alt="이전 페이지로"></a><strong>1</strong><a href="#this" onclick="fcltSearch(2); return false;">2</a><a href="#this" onclick="fcltSearch(3); return false;">3</a><a href="#this" onclick="fcltSearch(4); return false;">4</a><a href="#this" onclick="fcltSearch(5); return false;">5</a><a href="#this" onclick="fcltSearch(6); return false;">6</a><a href="#this" onclick="fcltSearch(7); return false;">7</a><a href="#this" onclick="fcltSearch(8); return false;">8</a><a href="#this" onclick="fcltSearch(9); return false;">9</a><a href="#this" onclick="fcltSearch(10); return false;">10</a><a class="direction last" href="#this" onclick="fcltSearch(11); return false;"><img src="/images/common/page_03.gif" alt="다음 페이지로"></a><a class="direction" href="#this" onclick="fcltSearch(657); return false;"><img src="/images/common/page_04.gif" alt="끝 페이지로"></a>
+
+	                  					
+	                  				</div>
+	                			</div>
+	                		</div>
+	                 	</div>
+					</div>
+				</div>
+				</div>
+				
+       			<!-- 해당메뉴 담당부서 출력 -->
+				
+			</div>
+		</div>			
+   	<!--// container --> 
+ 	</div>
+ 	<!--// bg --> 
+ 
+ 	<!-- footer -->
+ 	
+
+	<!-- footer -->
+	<footer class="footer">
+		<div class="footerN">
+			<ul>
+				<li>
+					<a href="/drh/DrhContentsHtmlView.do?menuSeq=2062" target="_blank" title="새창으로 이동">개인정보처리방침</a>
+				</li>
+				<li>
+					<a href="/drh/DrhContentsHtmlView.do?menuSeq=1757" target="_blank" title="새창으로 이동">영상정보처리기기 운영·관리방침</a>
+				</li>
+				<li>
+					<a href="/drh/DrhContentsHtmlView.do?menuSeq=1507" target="_blank" title="새창으로 이동">누리집개선의견</a>
+				</li>
+			</ul>
+			<a href="#" class="btn_top">TOP</a>
+			<address>
+				
+				
+					(35242)
+					
+				
+				대전광역시 서구 둔산로 100 (둔산동)&nbsp;/ &nbsp;대표전화 042)120(콜센터)
+			</address>
+			<p>COPYRIGHT 2016 (C) DAEJEON METROPOLITAN CITY. ALL RIGHTS RESERVED.</p>
+			<div class="foot_logo">대전광역시</div>
+		</div>	
+	</footer>
+	<!-- //footer -->
+ 	<!-- //footer --> 
+<!-- </div> -->
+</body>
+</html>
