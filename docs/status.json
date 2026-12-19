@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-19 09:31",
+ "updated": "2026-12-20 08:55",
  "status": {
-  "tour": "실패: 요청 실패: https://apis.data.go.kr/B551011/KorService2/searchFestival2 (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B551011/KorService2/searchFestival2?servi",
-  "kopis": "281건",
-  "culture": "실패: 요청 실패: https://apis.data.go.kr/B553457/cultureinfo/period2 (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B553457/cultureinfo/period2?serviceKey=312d648d9f",
-  "std_event": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_pblprfr_event_info_api (HTTPSConnectionPool(host='api.data.go.kr', port=443): Max retries exceeded with url: /openapi/tn_pubr_public_pblprfr_ev",
-  "std_festival": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_cltur_fstvl_api (HTTPSConnectionPool(host='api.data.go.kr', port=443): Max retries exceeded with url: /openapi/tn_pubr_public_cltur_fstvl_api?s",
-  "org": "12건 ({\"국립중앙과학관\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 체험\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 강좌·교육\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 어린이·가족\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 문화행사\": \"실패: 접속 실패: ConnectTimeout\", \"국립어린이박물관 교육 항목\": \"id,type,reserveType,image,alt,title,date\", \"국립어린이박물관 교육\": \"4건 (읽은 7건, 1쪽)\", \"국립어린이박물관 전시 항목\": \"id,name,subName,permanentSpecialSeparate,museumName,purchaseTarget,placeCode,startDateTime,endDateTime,attachments,register,createdAt,registerIpAddress,modifier,updatedAt\", \"국립어린이박물관 전시\": \"2건 (읽은 10건, 1쪽)\", \"세종시문화관광재단 문화행사\": \"5건 (읽은 10건, 1쪽)\", \"세종시 공식 블로그\": \"1건 (읽은 6건, 1쪽)\"})",
-  "news": "52건 ({\"rss\": {\"bing\": 0, \"google\": 2659}, \"후보기사\": 1031, \"새로읽음\": 250, \"행사\": 52, \"예시\": [\"울산|2026 크리스마스 뮤직 페스티벌|2026-12-22~2026-12-22|||구글\", \"강원|제4회 횡성교향악 대축제|2026-12-19~2026-12-19|||구글\", \"충남|충청광역연합 초광역 축제 교류 및 공동기획에 관한 조례안|2026-12-23~2026-12-23|가령 충남의 한 축제||원문\", \"충북|Sun타클로스 마켓|2026-12-24~2026-12-24|||구글\", \"서울|겨울잠자기대회|2026-12-20~2026-12-20|힘들다 - 보호자 인터뷰||원문\", \"서울|따뜻한 사랑·정 나눔 한궁 체험행사|2026-12-17~2026-12-23|대강당|오전 10시|원문\", \"부산|2026 부산교육한마당|2026-12-18~2026-12-18|학생들의 축하공연으로 진행된다. 부산교육관|오후 2시 30분|원문\", \"경북|산타와 함께, Fun Fun한 영어축제|2026-12-19~2026-12-19|강당||원문\"]})",
+  "tour": "258건",
+  "kopis": "279건",
+  "culture": "511건 (페이지키 PageNo, 원본 511/519건, 응답 '정상입니다.')",
+  "std_event": "65건 (원본 10775/10775건, 응답 00 NORMAL SERVICE.)",
+  "std_festival": "24건 (원본 1384/1384건, 응답 00 NORMAL SERVICE.)",
+  "org": "28건 ({\"국립중앙과학관\": \"6건 (읽은 18건, 1쪽)\", \"대전 OK예약 체험 쪽넘김\": \"post pageIdx\", \"대전 OK예약 체험\": \"6건 (읽은 10건, 6쪽)\", \"대전 OK예약 강좌·교육 쪽넘김\": \"post pageIdx\", \"대전 OK예약 강좌·교육\": \"0건 (읽은 10건, 4쪽)\", \"대전시립미술관 어린이·가족\": \"0건 (읽은 10건, 1쪽)\", \"대전시립미술관 문화행사\": \"0건 (읽은 10건, 1쪽)\", \"국립어린이박물관 교육 항목\": \"id,type,reserveType,image,alt,title,date\", \"국립어린이박물관 교육\": \"6건 (읽은 7건, 1쪽)\", \"국립어린이박물관 전시 항목\": \"id,name,subName,permanentSpecialSeparate,museumName,purchaseTarget,placeCode,startDateTime,endDateTime,attachments,register,createdAt,registerIpAddress,modifier,updatedAt\", \"국립어린이박물관 전시\": \"2건 (읽은 10건, 1쪽)\", \"세종시문화관광재단 문화행사\": \"5건 (읽은 10건, 1쪽)\", \"세종시 공식 블로그\": \"3건 (읽은 6건, 1쪽)\"})",
+  "news": "59건 ({\"rss\": {\"bing\": 0, \"google\": 3890}, \"후보기사\": 1425, \"새로읽음\": 250, \"행사\": 59, \"예시\": [\"서울|좋은 서울근교 빙송어축제|2026-12-05~2027-03-07|일원||원문\", \"대구|앞산해넘이 축제|2026-12-31~2026-12-31|||구글\", \"충남|의 겨울 축제|2026-12-24~2026-12-27|더한다. 이곳|오후 1시 ~ 8시|원문\", \"경기|2027 해돋이 축제|2027-01-01~2027-01-01|출입이 제한된 민통선 일대|오전 5시 40분 ~ 8시|원문\", \"충남|충청광역연합 초광역 축제 교류 및 공동기획에 관한 조례안|2026-12-23~2026-12-23|가령 충남의 한 축제||원문\", \"전남|2026 함평 겨울빛축제|2026-12-20~2026-12-20|함평읍 빛의 거리 특설무대|오후 4시 ~ 9시|원문\", \"서울|겨울잠자기대회|2026-12-20~2026-12-20|힘들다 - 보호자 인터뷰||원문\", \"서울|따뜻한 사랑·정 나눔 한궁 체험행사|2026-12-17~2026-12-23|대강당|오전 10시|원문\"]})",
   "manual": "0건",
-  "dropped": "{'kopis': '기간밖 0, 아이행사아님 0', 'org': '기간밖 0, 아이행사아님 4', 'news': '기간밖 0, 아이행사아님 0'}",
-  "final_by_source": "{'kopis': 239, 'org': 8, 'news': 52}"
+  "dropped": "{'tour': '기간밖 202, 아이행사아님 0', 'kopis': '기간밖 0, 아이행사아님 0', 'culture': '기간밖 1, 아이행사아님 312', 'std_event': '기간밖 0, 아이행사아님 37', 'std_festival': '기간밖 0, 아이행사아님 1', 'org': '기간밖 0, 아이행사아님 5', 'news': '기간밖 0, 아이행사아님 0'}",
+  "final_by_source": "{'tour': 54, 'kopis': 241, 'culture': 172, 'std_event': 25, 'std_festival': 22, 'org': 23, 'news': 57}"
  },
- "count": 299
+ "count": 594
 }
