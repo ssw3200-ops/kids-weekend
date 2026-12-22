@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-21 09:25",
+ "updated": "2026-12-22 11:50",
  "status": {
-  "tour": "257건",
-  "kopis": "234건",
-  "culture": "실패: 요청 실패: https://apis.data.go.kr/B553457/cultureinfo/period2 (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-  "std_event": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_pblprfr_event_info_api (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-  "std_festival": "24건 (원본 1384/1384건, 응답 00 NORMAL SERVICE.)",
-  "org": "24건 ({\"국립중앙과학관\": \"5건 (읽은 17건, 1쪽)\", \"대전 OK예약 체험 쪽넘김\": \"post pageIdx\", \"대전 OK예약 체험\": \"3건 (읽은 10건, 6쪽)\", \"대전 OK예약 강좌·교육 쪽넘김\": \"post pageIdx\", \"대전 OK예약 강좌·교육\": \"0건 (읽은 40건, 4쪽)\", \"대전시립미술관 어린이·가족\": \"0건 (읽은 10건, 1쪽)\", \"대전시립미술관 문화행사\": \"0건 (읽은 10건, 1쪽)\", \"국립어린이박물관 교육 항목\": \"id,type,reserveType,image,alt,title,date\", \"국립어린이박물관 교육\": \"6건 (읽은 7건, 1쪽)\", \"국립어린이박물관 전시 항목\": \"id,name,subName,permanentSpecialSeparate,museumName,purchaseTarget,placeCode,startDateTime,endDateTime,attachments,register,createdAt,registerIpAddress,modifier,updatedAt\", \"국립어린이박물관 전시\": \"2건 (읽은 10건, 1쪽)\", \"세종시문화관광재단 문화행사\": \"5건 (읽은 10건, 1쪽)\", \"세종시 공식 블로그\": \"3건 (읽은 6건, 1쪽)\"})",
-  "news": "71건 ({\"rss\": {\"bing\": 0, \"google\": 4003}, \"후보기사\": 1458, \"새로읽음\": 250, \"행사\": 71, \"예시\": [\"강원|지역축제 진단 및 성과평가 용역 보고회|2026-12-23~2026-12-23||오후 3시|원문\", \"충남|크리스마스 온천 축제|2026-12-25~2026-12-27|이글루|오전 10시 ~ 오후 6시|원문\", \"대구|앞산해넘이 축제|2026-12-31~2026-12-31|앞산빨래터공원|오후 4시|원문\", \"대전|다양한 배움과 체험의 기회를 누릴 수 있도록 힘을 보태겠다|2026-12-25~2026-12-27|상소동 동구청소년자연수련원||원문\", \"충남|2026년 논산시 청소년 송년페스티벌|2026-12-23~2026-12-23|육군훈련소 연무관|오후 1시 ~ 5시|원문\", \"경기|2027년 경기도 청소년 진로·문화 축제|2026-12-21~2026-12-21|||원문\", \"충북|메리 놀다락 크리스마스! : 작은 공간에서 만나는 큰 크리스마스 축제|2026-12-21~2026-12-21|||원문\", \"충북|청주시다함께돌봄센터 늘봄 페스티벌|2026-12-21~2026-12-21|청주대학교 석우문화체육관|오후 1시 ~ 5시|원문\"]})",
+  "tour": "실패: 요청 실패: https://apis.data.go.kr/B551011/KorService2/searchFestival2 (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B551011/KorService2/searchFestival2?servi",
+  "kopis": "236건",
+  "culture": "실패: 요청 실패: https://apis.data.go.kr/B553457/cultureinfo/period2 (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B553457/cultureinfo/period2?serviceKey=312d648d9f",
+  "std_event": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_pblprfr_event_info_api (HTTPSConnectionPool(host='api.data.go.kr', port=443): Max retries exceeded with url: /openapi/tn_pubr_public_pblprfr_ev",
+  "std_festival": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_cltur_fstvl_api (HTTPSConnectionPool(host='api.data.go.kr', port=443): Max retries exceeded with url: /openapi/tn_pubr_public_cltur_fstvl_api?s",
+  "org": "17건 ({\"국립중앙과학관\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 체험\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 강좌·교육\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 어린이·가족\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 문화행사\": \"실패: 접속 실패: ConnectTimeout\", \"국립어린이박물관 교육 항목\": \"id,type,reserveType,image,alt,title,date\", \"국립어린이박물관 교육\": \"6건 (읽은 12건, 1쪽)\", \"국립어린이박물관 전시 항목\": \"id,name,subName,permanentSpecialSeparate,museumName,purchaseTarget,placeCode,startDateTime,endDateTime,attachments,register,createdAt,registerIpAddress,modifier,updatedAt\", \"국립어린이박물관 전시\": \"3건 (읽은 11건, 1쪽)\", \"세종시문화관광재단 문화행사\": \"5건 (읽은 10건, 1쪽)\", \"세종시 공식 블로그\": \"3건 (읽은 6건, 1쪽)\"})",
+  "news": "82건 ({\"rss\": {\"bing\": 0, \"google\": 3815}, \"후보기사\": 1440, \"새로읽음\": 250, \"행사\": 82, \"예시\": [\"부산|사하구 장림포구서 크리스마스 축제|2026-12-22~2026-12-22|사하구 장림포구(부네치아) 일원|오후 12시|원문\", \"부산|2026 메리 남포! 크리스마스 축제|2026-12-23~2026-12-24|남포지하도상가 BISCO갤러리 광장|오후 3시|원문\", \"부산|기장시장서 크리스마스 축제|2026-12-24~2026-12-25|기장시장 일원||원문\", \"강원|크리스마스 마켓에 불꽃쇼·떡국 나눔까지|2026-12-25~2026-12-25|페스타 플라자||원문\", \"강원|도깨비 불꽃축제|2027-01-01~2027-01-01|중앙광장 정동진 모래시계공원 일원||원문\", \"충북|겨울왕국 페스티벌 시즌2|2026-12-22~2026-12-22|||원문\", \"충북|제천 겨울왕국 페스티벌 시즌2|2026-12-23~2026-12-23|원도심 의림지 일원||원문\", \"충북|2026 겨울맞이 송년 단올 상생마켓|2026-12-22~2026-12-22|단양구경시장 내 문화광장||원문\"]})",
   "manual": "0건",
-  "dropped": "{'tour': '기간밖 205, 아이행사아님 0', 'kopis': '기간밖 0, 아이행사아님 0', 'std_festival': '기간밖 0, 아이행사아님 1', 'org': '기간밖 0, 아이행사아님 5', 'news': '기간밖 0, 아이행사아님 0'}",
-  "final_by_source": "{'tour': 51, 'kopis': 208, 'std_festival': 22, 'org': 19, 'news': 70}"
+  "dropped": "{'kopis': '기간밖 0, 아이행사아님 0', 'org': '기간밖 0, 아이행사아님 5', 'news': '기간밖 0, 아이행사아님 0'}",
+  "final_by_source": "{'kopis': 209, 'org': 12, 'news': 82}"
  },
- "count": 370
+ "count": 303
 }
