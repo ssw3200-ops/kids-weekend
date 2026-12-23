@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-22 11:50",
+ "updated": "2026-12-23 10:26",
  "status": {
   "tour": "실패: 요청 실패: https://apis.data.go.kr/B551011/KorService2/searchFestival2 (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B551011/KorService2/searchFestival2?servi",
-  "kopis": "236건",
+  "kopis": "235건",
   "culture": "실패: 요청 실패: https://apis.data.go.kr/B553457/cultureinfo/period2 (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B553457/cultureinfo/period2?serviceKey=312d648d9f",
   "std_event": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_pblprfr_event_info_api (HTTPSConnectionPool(host='api.data.go.kr', port=443): Max retries exceeded with url: /openapi/tn_pubr_public_pblprfr_ev",
   "std_festival": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_cltur_fstvl_api (HTTPSConnectionPool(host='api.data.go.kr', port=443): Max retries exceeded with url: /openapi/tn_pubr_public_cltur_fstvl_api?s",
-  "org": "17건 ({\"국립중앙과학관\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 체험\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 강좌·교육\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 어린이·가족\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 문화행사\": \"실패: 접속 실패: ConnectTimeout\", \"국립어린이박물관 교육 항목\": \"id,type,reserveType,image,alt,title,date\", \"국립어린이박물관 교육\": \"6건 (읽은 12건, 1쪽)\", \"국립어린이박물관 전시 항목\": \"id,name,subName,permanentSpecialSeparate,museumName,purchaseTarget,placeCode,startDateTime,endDateTime,attachments,register,createdAt,registerIpAddress,modifier,updatedAt\", \"국립어린이박물관 전시\": \"3건 (읽은 11건, 1쪽)\", \"세종시문화관광재단 문화행사\": \"5건 (읽은 10건, 1쪽)\", \"세종시 공식 블로그\": \"3건 (읽은 6건, 1쪽)\"})",
-  "news": "82건 ({\"rss\": {\"bing\": 0, \"google\": 3815}, \"후보기사\": 1440, \"새로읽음\": 250, \"행사\": 82, \"예시\": [\"부산|사하구 장림포구서 크리스마스 축제|2026-12-22~2026-12-22|사하구 장림포구(부네치아) 일원|오후 12시|원문\", \"부산|2026 메리 남포! 크리스마스 축제|2026-12-23~2026-12-24|남포지하도상가 BISCO갤러리 광장|오후 3시|원문\", \"부산|기장시장서 크리스마스 축제|2026-12-24~2026-12-25|기장시장 일원||원문\", \"강원|크리스마스 마켓에 불꽃쇼·떡국 나눔까지|2026-12-25~2026-12-25|페스타 플라자||원문\", \"강원|도깨비 불꽃축제|2027-01-01~2027-01-01|중앙광장 정동진 모래시계공원 일원||원문\", \"충북|겨울왕국 페스티벌 시즌2|2026-12-22~2026-12-22|||원문\", \"충북|제천 겨울왕국 페스티벌 시즌2|2026-12-23~2026-12-23|원도심 의림지 일원||원문\", \"충북|2026 겨울맞이 송년 단올 상생마켓|2026-12-22~2026-12-22|단양구경시장 내 문화광장||원문\"]})",
+  "org": "18건 ({\"국립중앙과학관\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 체험\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 강좌·교육\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 어린이·가족\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 문화행사\": \"실패: 접속 실패: ConnectTimeout\", \"국립어린이박물관 교육 항목\": \"id,type,reserveType,image,alt,title,date\", \"국립어린이박물관 교육\": \"6건 (읽은 12건, 1쪽)\", \"국립어린이박물관 전시 항목\": \"id,name,subName,permanentSpecialSeparate,museumName,purchaseTarget,placeCode,startDateTime,endDateTime,attachments,register,createdAt,registerIpAddress,modifier,updatedAt\", \"국립어린이박물관 전시\": \"3건 (읽은 11건, 1쪽)\", \"세종시문화관광재단 문화행사\": \"6건 (읽은 10건, 1쪽)\", \"세종시 공식 블로그\": \"3건 (읽은 6건, 1쪽)\"})",
+  "news": "86건 ({\"rss\": {\"bing\": 0, \"google\": 3882}, \"후보기사\": 1464, \"새로읽음\": 250, \"행사\": 86, \"예시\": [\"부산|부산 크리스마스 축제|2026-12-24~2026-12-24|사하구 장림포구 일원|오후 5시 ~ 9시|원문\", \"전남|땅끝 해넘이·해맞이 축제|2026-12-31~2026-12-31|한반도의 시작 땅끝해남||원문\", \"부산|장림포구서 크리스마스 축제|2026-12-24~2026-12-24|크리스마스 문화행사가 장림포구||원문\", \"부산|2026 메리 남포! 크리스마스 축제|2026-12-23~2026-12-24|남포지하도상가 BISCO갤러리 광장|오후 3시|원문\", \"대구|2026년 송년자선음악회|2026-12-31~2026-12-31|영진전문대학교 국제세미나실||원문\", \"대전|명상정원 해맞이 행사|2027-01-01~2027-01-01|대청동 명상정원 일원|오전 7시|원문\", \"강원|크리스마스 마켓에 불꽃쇼·떡국 나눔까지|2026-12-25~2026-12-25|페스타 플라자||원문\", \"강원|도깨비 불꽃축제|2027-01-01~2027-01-01|중앙광장 정동진 모래시계공원 일원||원문\"]})",
   "manual": "0건",
-  "dropped": "{'kopis': '기간밖 0, 아이행사아님 0', 'org': '기간밖 0, 아이행사아님 5', 'news': '기간밖 0, 아이행사아님 0'}",
-  "final_by_source": "{'kopis': 209, 'org': 12, 'news': 82}"
+  "dropped": "{'kopis': '기간밖 0, 아이행사아님 0', 'org': '기간밖 0, 아이행사아님 6', 'news': '기간밖 0, 아이행사아님 1'}",
+  "final_by_source": "{'kopis': 208, 'org': 12, 'news': 85}"
  },
- "count": 303
+ "count": 305
 }
