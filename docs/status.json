@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23 10:26",
+ "updated": "2026-12-24 10:28",
  "status": {
-  "tour": "실패: 요청 실패: https://apis.data.go.kr/B551011/KorService2/searchFestival2 (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B551011/KorService2/searchFestival2?servi",
-  "kopis": "235건",
-  "culture": "실패: 요청 실패: https://apis.data.go.kr/B553457/cultureinfo/period2 (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B553457/cultureinfo/period2?serviceKey=312d648d9f",
-  "std_event": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_pblprfr_event_info_api (HTTPSConnectionPool(host='api.data.go.kr', port=443): Max retries exceeded with url: /openapi/tn_pubr_public_pblprfr_ev",
-  "std_festival": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_cltur_fstvl_api (HTTPSConnectionPool(host='api.data.go.kr', port=443): Max retries exceeded with url: /openapi/tn_pubr_public_cltur_fstvl_api?s",
-  "org": "18건 ({\"국립중앙과학관\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 체험\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 강좌·교육\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 어린이·가족\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 문화행사\": \"실패: 접속 실패: ConnectTimeout\", \"국립어린이박물관 교육 항목\": \"id,type,reserveType,image,alt,title,date\", \"국립어린이박물관 교육\": \"6건 (읽은 12건, 1쪽)\", \"국립어린이박물관 전시 항목\": \"id,name,subName,permanentSpecialSeparate,museumName,purchaseTarget,placeCode,startDateTime,endDateTime,attachments,register,createdAt,registerIpAddress,modifier,updatedAt\", \"국립어린이박물관 전시\": \"3건 (읽은 11건, 1쪽)\", \"세종시문화관광재단 문화행사\": \"6건 (읽은 10건, 1쪽)\", \"세종시 공식 블로그\": \"3건 (읽은 6건, 1쪽)\"})",
-  "news": "86건 ({\"rss\": {\"bing\": 0, \"google\": 3882}, \"후보기사\": 1464, \"새로읽음\": 250, \"행사\": 86, \"예시\": [\"부산|부산 크리스마스 축제|2026-12-24~2026-12-24|사하구 장림포구 일원|오후 5시 ~ 9시|원문\", \"전남|땅끝 해넘이·해맞이 축제|2026-12-31~2026-12-31|한반도의 시작 땅끝해남||원문\", \"부산|장림포구서 크리스마스 축제|2026-12-24~2026-12-24|크리스마스 문화행사가 장림포구||원문\", \"부산|2026 메리 남포! 크리스마스 축제|2026-12-23~2026-12-24|남포지하도상가 BISCO갤러리 광장|오후 3시|원문\", \"대구|2026년 송년자선음악회|2026-12-31~2026-12-31|영진전문대학교 국제세미나실||원문\", \"대전|명상정원 해맞이 행사|2027-01-01~2027-01-01|대청동 명상정원 일원|오전 7시|원문\", \"강원|크리스마스 마켓에 불꽃쇼·떡국 나눔까지|2026-12-25~2026-12-25|페스타 플라자||원문\", \"강원|도깨비 불꽃축제|2027-01-01~2027-01-01|중앙광장 정동진 모래시계공원 일원||원문\"]})",
+  "tour": "247건",
+  "kopis": "234건",
+  "culture": "실패: 요청 실패: https://apis.data.go.kr/B553457/cultureinfo/period2 (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+  "std_event": "47건 (원본 10774/10774건, 응답 00 NORMAL SERVICE.)",
+  "std_festival": "24건 (원본 1384/1384건, 응답 00 NORMAL SERVICE.)",
+  "org": "26건 ({\"국립중앙과학관\": \"6건 (읽은 19건, 1쪽)\", \"대전 OK예약 체험 쪽넘김\": \"post pageIdx\", \"대전 OK예약 체험\": \"3건 (읽은 10건, 6쪽)\", \"대전 OK예약 강좌·교육 쪽넘김\": \"post pageIdx\", \"대전 OK예약 강좌·교육\": \"0건 (읽은 40건, 4쪽)\", \"대전시립미술관 어린이·가족\": \"0건 (읽은 10건, 1쪽)\", \"대전시립미술관 문화행사\": \"0건 (읽은 10건, 1쪽)\", \"국립어린이박물관 교육 항목\": \"id,type,reserveType,image,alt,title,date\", \"국립어린이박물관 교육\": \"6건 (읽은 12건, 1쪽)\", \"국립어린이박물관 전시 항목\": \"id,name,subName,permanentSpecialSeparate,museumName,purchaseTarget,placeCode,startDateTime,endDateTime,attachments,register,createdAt,registerIpAddress,modifier,updatedAt\", \"국립어린이박물관 전시\": \"3건 (읽은 11건, 1쪽)\", \"세종시문화관광재단 문화행사\": \"5건 (읽은 10건, 1쪽)\", \"세종시 공식 블로그\": \"3건 (읽은 6건, 1쪽)\"})",
+  "news": "90건 ({\"rss\": {\"bing\": 0, \"google\": 3915}, \"후보기사\": 1462, \"새로읽음\": 250, \"행사\": 90, \"예시\": [\"충북|진로직업체험의 날|2026-12-24~2026-12-24|본청||원문\", \"세종|법령퀴즈 골든벨 대회|2026-12-24~2026-12-24|정부세종청사 체육관||원문\", \"서울|2027 신년 해맞이축제|2027-01-01~2027-01-01|하늘공원 동측 정상|오전 6시 30분|원문\", \"부산|부산 크리스마스 축제|2026-12-24~2026-12-24|사하구 장림포구 일원|오후 5시 ~ 9시|원문\", \"전남|강진아트홀 크리스마스 축제|2026-12-25~2026-12-26|가족들이 집 가까이|오후 1시 ~ 오후 6시|원문\", \"경기|실내 스포츠축제|2026-12-25~2026-12-27|||원문\", \"강원|제6회 강릉크리스마스겨울축제|2026-12-23~2026-12-27|월화거리 일원(홈플러스 강릉점 옆)|오전 11시 ~ 오후 9시|원문\", \"전북|크리스마스엔 안전체험 어때요?|2026-12-25~2026-12-25||오전 10시 ~ 오후 5시|원문\"]})",
   "manual": "0건",
-  "dropped": "{'kopis': '기간밖 0, 아이행사아님 0', 'org': '기간밖 0, 아이행사아님 6', 'news': '기간밖 0, 아이행사아님 1'}",
-  "final_by_source": "{'kopis': 208, 'org': 12, 'news': 85}"
+  "dropped": "{'tour': '기간밖 193, 아이행사아님 0', 'kopis': '기간밖 0, 아이행사아님 0', 'std_event': '기간밖 0, 아이행사아님 22', 'std_festival': '기간밖 0, 아이행사아님 1', 'org': '기간밖 0, 아이행사아님 5', 'news': '기간밖 0, 아이행사아님 1'}",
+  "final_by_source": "{'tour': 53, 'kopis': 207, 'std_event': 24, 'std_festival': 22, 'org': 21, 'news': 83}"
  },
- "count": 305
+ "count": 410
 }
