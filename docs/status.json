@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28 10:00",
+ "updated": "2026-12-29 12:48",
  "status": {
-  "tour": "213건",
-  "kopis": "122건",
-  "culture": "266건 (페이지키 PageNo, 원본 266/266건, 응답 '정상입니다.')",
-  "std_event": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_pblprfr_event_info_api (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-  "std_festival": "22건 (원본 1384/1384건, 응답 00 NORMAL SERVICE.)",
-  "org": "69건 ({\"국립중앙과학관\": \"4건 (읽은 17건, 1쪽)\", \"대전 OK예약 체험 쪽넘김\": \"post pageIdx\", \"대전 OK예약 체험\": \"7건 (읽은 11건, 6쪽)\", \"대전 OK예약 강좌·교육 쪽넘김\": \"post pageIdx\", \"대전 OK예약 강좌·교육\": \"40건 (읽은 40건, 4쪽)\", \"대전시립미술관 어린이·가족\": \"0건 (읽은 10건, 1쪽)\", \"대전시립미술관 문화행사\": \"0건 (읽은 10건, 1쪽)\", \"국립어린이박물관 교육 항목\": \"id,type,reserveType,image,alt,title,date\", \"국립어린이박물관 교육\": \"10건 (읽은 11건, 1쪽)\", \"국립어린이박물관 전시 항목\": \"id,name,subName,permanentSpecialSeparate,museumName,purchaseTarget,placeCode,startDateTime,endDateTime,attachments,register,createdAt,registerIpAddress,modifier,updatedAt\", \"국립어린이박물관 전시\": \"3건 (읽은 11건, 1쪽)\", \"세종시문화관광재단 문화행사\": \"3건 (읽은 10건, 1쪽)\", \"세종시 공식 블로그\": \"2건 (읽은 6건, 1쪽)\"})",
-  "news": "76건 ({\"rss\": {\"bing\": 0, \"google\": 3555}, \"후보기사\": 1134, \"새로읽음\": 250, \"행사\": 76, \"예시\": [\"부산|2027 동구파크골프 신년대회|2027-01-09~2027-01-09|동호인들의 축제 한마당이 부산|오전 9시 30분|원문\", \"인천|송년제야 문화축제|2027-01-01~2027-01-01|인천문화예술회관 야외광장|오후 6시 ~ 9시|원문\", \"울산|2027 간절곶 해맞이 행사|2027-01-01~2027-01-01|울산 간절곶|오후 4시 30분 ~ 오후 11시|원문\", \"울산|2027년 대왕암 해맞이 행사 준비 상황 보고회|2026-12-31~2026-12-31|준비상황보고회'가 열렸다. 이 회의|오전 5시 30분 ~ 8시|원문\", \"전북|2026 전주제야축제|2026-12-31~2026-12-31|전주시청 앞 노송광장|오후 9시|원문\", \"대구|2026년 기증자 예우행사|2026-12-29~2026-12-29|현재 대구미술관||원문\", \"경기|2026년 경기인디뮤직페스티벌|2027-01-01~2027-01-01|서호잔디광장||원문\", \"강원|2027 얼음나라 화천 산천어축제|2027-01-09~2027-01-31|화천군 화천읍 중앙로 일대|오후 4시|원문\"]})",
+  "tour": "실패: 요청 실패: https://apis.data.go.kr/B551011/KorService2/searchFestival2 (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B551011/KorService2/searchFestival2?servi",
+  "kopis": "125건",
+  "culture": "실패: 요청 실패: https://apis.data.go.kr/B553457/cultureinfo/period2 (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B553457/cultureinfo/period2?serviceKey=312d648d9f",
+  "std_event": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_pblprfr_event_info_api (HTTPSConnectionPool(host='api.data.go.kr', port=443): Max retries exceeded with url: /openapi/tn_pubr_public_pblprfr_ev",
+  "std_festival": "실패: 요청 실패: https://api.data.go.kr/openapi/tn_pubr_public_cltur_fstvl_api (HTTPSConnectionPool(host='api.data.go.kr', port=443): Max retries exceeded with url: /openapi/tn_pubr_public_cltur_fstvl_api?s",
+  "org": "19건 ({\"국립중앙과학관\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 체험\": \"실패: 접속 실패: ConnectTimeout\", \"대전 OK예약 강좌·교육\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 어린이·가족\": \"실패: 접속 실패: ConnectTimeout\", \"대전시립미술관 문화행사\": \"실패: 접속 실패: ConnectTimeout\", \"국립어린이박물관 교육 항목\": \"id,type,reserveType,image,alt,title,date\", \"국립어린이박물관 교육\": \"10건 (읽은 11건, 1쪽)\", \"국립어린이박물관 전시 항목\": \"id,name,subName,permanentSpecialSeparate,museumName,purchaseTarget,placeCode,startDateTime,endDateTime,attachments,register,createdAt,registerIpAddress,modifier,updatedAt\", \"국립어린이박물관 전시\": \"3건 (읽은 11건, 1쪽)\", \"세종시문화관광재단 문화행사\": \"4건 (읽은 10건, 1쪽)\", \"세종시 공식 블로그\": \"2건 (읽은 6건, 1쪽)\"})",
+  "news": "77건 ({\"rss\": {\"bing\": 0, \"google\": 3516}, \"후보기사\": 1180, \"새로읽음\": 250, \"행사\": 77, \"예시\": [\"서울|용왕산 해맞이 축제|2027-01-01~2027-01-01|용왕산 일원|오전 6시 30분|원문\", \"서울|2027년 응봉산 해맞이 축제|2027-01-01~2027-01-01|응봉산 팔각정||원문\", \"인천|2026 송년제야 문화축제|2027-01-01~2027-01-01|인천문화예술회관 야외광장|오후 6시 ~ 9시|원문\", \"전북|변산해넘이축제|2026-12-31~2026-12-31|변산해수욕장 일원|오후 1시 ~ 8시|원문\", \"경북|제27회 현일축제|2026-12-01~2026-12-29|교정 일원||원문\", \"서울|2027 해맞이 축제|2027-01-01~2027-01-01|응봉산||원문\", \"서울|2026 제야의 종 타종행사|2026-12-31~2026-12-31|보신각 일대|오후 6시|원문\", \"서울|2026 서울윈터페스티벌|2026-12-31~2026-12-31|서울특별시 서울 도심 광화문광장·청계천·서울광장·DDP|오후 6시 ~ 11시|원문\"]})",
   "manual": "0건",
-  "dropped": "{'tour': '기간밖 165, 아이행사아님 0', 'kopis': '기간밖 0, 아이행사아님 0', 'culture': '기간밖 1, 아이행사아님 155', 'std_festival': '기간밖 0, 아이행사아님 0', 'org': '기간밖 0, 아이행사아님 4', 'news': '기간밖 0, 아이행사아님 1'}",
-  "final_by_source": "{'tour': 46, 'kopis': 116, 'culture': 103, 'std_festival': 21, 'org': 64, 'news': 71}"
+  "dropped": "{'kopis': '기간밖 0, 아이행사아님 0', 'org': '기간밖 0, 아이행사아님 5', 'news': '기간밖 0, 아이행사아님 1'}",
+  "final_by_source": "{'kopis': 119, 'org': 14, 'news': 76}"
  },
- "count": 421
+ "count": 209
 }
